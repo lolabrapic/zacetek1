@@ -1,2 +1,3 @@
 # zacetek1
-first repository
+#first repository
+#hocem se nauciti programirati
